@@ -1,0 +1,336 @@
+{
+  "first": "Firas",
+  "last": "Hakima",
+  "github": "FirasHakima",
+  "linkedin": "https://www.linkedin.com/in/firas-hakima-b7bb67256/",
+  "email": "firashk0007@gmail.com",
+  "email2": "firas.hakima@episousse.com.tn",
+  "location": {
+    "en": "Monastir, Tunisia",
+    "fr": "Monastir, Tunisie",
+    "de": "Monastir, Tunesien",
+    "ar": "المنستير، تونس"
+  },
+  "role": {
+    "en": "Junior Full-Stack Developer",
+    "fr": "Développeur Full-Stack Junior",
+    "de": "Junior Full-Stack-Entwickler",
+    "ar": "مطوّر Full-Stack مبتدئ"
+  },
+  "tagline": {
+    "en": "I build web and desktop applications with React, Node.js and SQL, from the interface to the database.",
+    "fr": "Je crée des applications web et desktop avec React, Node.js et SQL, de l'interface à la base de données.",
+    "de": "Ich entwickle Web- und Desktop-Anwendungen mit React, Node.js und SQL, von der Oberfläche bis zur Datenbank.",
+    "ar": "أبني تطبيقات ويب وسطح مكتب باستخدام React وNode.js وSQL، من الواجهة إلى قاعدة البيانات."
+  },
+  "bio": {
+    "en": "Software engineering student at EPI Polytechnique Sousse. I hold a Bachelor's degree in Computer Science (Software Engineering track) and I am in the fourth year of my engineering studies, with one year remaining. I have completed three internships, including my final-year project, and I build cross-platform apps such as a restaurant point-of-sale system and an offline gym manager. I also hold Cisco CCNA, AWS Academy and Meta certifications. I am looking for an internship or a junior software engineer role.",
+    "fr": "Élève ingénieur à EPI Polytechnique Sousse. Titulaire d'une licence en informatique (spécialité génie logiciel), je suis en quatrième année du cycle ingénieur et il me reste une année d'études. J'ai réalisé trois stages, dont mon stage de PFE, et je développe des applications multiplateformes comme un système de point de vente pour restaurants et un gestionnaire de salle de sport hors ligne. Je suis aussi certifié Cisco CCNA, AWS Academy et Meta. Je recherche un stage ou un poste d'ingénieur logiciel junior.",
+    "de": "Student der Softwaretechnik an der EPI Polytechnique Sousse. Ich habe einen Bachelor in Informatik (Schwerpunkt Softwareentwicklung) und bin im vierten Jahr meines Ingenieurstudiums; ein Jahr liegt noch vor mir. Ich habe drei Praktika absolviert, darunter mein Abschlussprojekt, und entwickle plattformübergreifende Anwendungen wie ein Kassensystem für Restaurants und eine Offline-Verwaltung für Fitnessstudios. Dazu kommen Zertifikate von Cisco (CCNA), AWS Academy und Meta. Ich suche ein Praktikum oder eine Junior-Stelle als Softwareentwickler.",
+    "ar": "طالب هندسة برمجيات في EPI Polytechnique Sousse. حاصل على إجازة في الإعلامية (اختصاص هندسة البرمجيات)، وأنا في السنة الرابعة من دراستي الهندسية، وتبقت لي سنة واحدة. أنجزت ثلاثة تربصات، منها تربص مشروع نهاية الدراسات، وأطوّر تطبيقات متعددة المنصات مثل نظام نقطة بيع للمطاعم وتطبيق مكتبي بدون إنترنت لإدارة قاعة رياضة. أحمل أيضًا شهادات Cisco CCNA وAWS Academy وMeta. أبحث عن تربص أو وظيفة مهندس برمجيات مبتدئ."
+  },
+  "skills": [
+    "JavaScript",
+    "React.js",
+    "Node.js",
+    "Express.js",
+    "Electron.js",
+    "REST API",
+    "HTML5 / CSS3",
+    "MySQL",
+    "SQLite",
+    "PostgreSQL",
+    "MongoDB",
+    "Firebase",
+    "Sequelize",
+    "JWT / OTP",
+    "Docker",
+    "Git / GitHub",
+    "Linux",
+    "Cisco CCNA",
+    "Cybersecurity",
+    "AWS Cloud",
+    "Agile / Scrum",
+    "UML"
+  ],
+  "education": [
+    {
+      "years": {
+        "en": "2025 – Present",
+        "fr": "2025 – Aujourd'hui",
+        "de": "2025 – Heute",
+        "ar": "2025 – الآن"
+      },
+      "school": "EPI Polytechnique Sousse",
+      "degree": {
+        "en": "Engineering Degree in Computer Engineering, Year 4 (1 year remaining)",
+        "fr": "Cycle ingénieur en informatique, 4e année (1 an restant)",
+        "de": "Ingenieurstudium Informatik, 4. Jahr (noch 1 Jahr)",
+        "ar": "دورة المهندسين في الإعلامية، السنة الرابعة (بقيت سنة واحدة)"
+      }
+    },
+    {
+      "years": "2022 – 2025",
+      "school": "EPI Polytechnique Sousse",
+      "degree": {
+        "en": "National Bachelor's Degree in Computer Science, Software Engineering track",
+        "fr": "Licence nationale en informatique, spécialité génie logiciel",
+        "de": "Nationaler Bachelor in Informatik, Schwerpunkt Softwareentwicklung",
+        "ar": "إجازة وطنية في الإعلامية، اختصاص هندسة البرمجيات"
+      }
+    }
+  ],
+  "experience": [
+    {
+      "years": "02/2025 – 06/2025",
+      "org": "EITECH",
+      "title": {
+        "en": "Full-Stack / Software Developer Intern (final-year project)",
+        "fr": "Stagiaire développeur full-stack / logiciel (stage de PFE)",
+        "de": "Praktikant Full-Stack-/Softwareentwicklung (Abschlussprojekt)",
+        "ar": "متربص مطوّر Full-Stack (تربص مشروع نهاية الدراسات)"
+      },
+      "desc": {
+        "en": "Carried out my final-year project (PFE).",
+        "fr": "Réalisation de mon projet de fin d'études (PFE).",
+        "de": "Durchführung meines Abschlussprojekts (PFE).",
+        "ar": "إنجاز مشروع نهاية الدراسات."
+      }
+    },
+    {
+      "years": "06/2024 – 07/2024",
+      "org": "RB iT Next Solutions",
+      "title": {
+        "en": "Web Developer Intern",
+        "fr": "Stagiaire développeur web",
+        "de": "Praktikant Webentwicklung",
+        "ar": "متربص مطوّر ويب"
+      },
+      "desc": {
+        "en": "Developed Pharma+, a pharmacy web app on the MERN stack.",
+        "fr": "Développement de Pharma+, une application web de pharmacie (stack MERN).",
+        "de": "Entwicklung von Pharma+, einer Apotheken-Webanwendung (MERN-Stack).",
+        "ar": "تطوير Pharma+، تطبيق ويب للصيدلية باستخدام MERN."
+      }
+    },
+    {
+      "years": "01/2022 – 02/2022",
+      "org": "Trésorerie Régionale des Finances de Monastir",
+      "title": {
+        "en": "Introductory internship",
+        "fr": "Stage d'initiation",
+        "de": "Einführungspraktikum",
+        "ar": "تربص تعريفي"
+      },
+      "desc": {
+        "en": "",
+        "fr": "",
+        "de": "",
+        "ar": ""
+      }
+    }
+  ],
+  "certs": [
+    {
+      "name": "AWS Academy Graduate: Cloud Foundations",
+      "issuer": "AWS Academy (20 h)",
+      "year": "Jun 2026",
+      "url": "https://www.credly.com/go/IMd5MMC5"
+    },
+    {
+      "name": "CCNA: Switching, Routing, and Wireless Essentials",
+      "issuer": "Cisco Networking Academy, via EPI Sousse",
+      "year": "Mar 2026",
+      "url": "assets/certificates/ccna-srwe.pdf"
+    },
+    {
+      "name": "CCNA: Introduction to Networks",
+      "issuer": "Cisco Networking Academy",
+      "year": "Mar 2026",
+      "url": "assets/certificates/ccna-intro-to-networks.pdf"
+    },
+    {
+      "name": "Introduction to Cybersecurity",
+      "issuer": "Cisco Networking Academy, via EPI Sousse",
+      "year": "Mar 2026",
+      "url": "assets/certificates/intro-cybersecurity.pdf"
+    },
+    {
+      "name": "ICDL Digital Marketing",
+      "issuer": "ICDL Asia",
+      "year": "2025",
+      "url": "assets/certificates/icdl-digital-marketing.pdf"
+    },
+    {
+      "name": "Nuit de l'Info 2024 (competition participation)",
+      "issuer": "EPI Group",
+      "year": "Dec 2024",
+      "url": "assets/certificates/nuit-de-linfo-2024.pdf"
+    },
+    {
+      "name": "React Basics",
+      "issuer": "Meta, on Coursera",
+      "year": "Nov 2024",
+      "url": "https://coursera.org/verify/UPT498IW8C4J"
+    },
+    {
+      "name": "Programming with JavaScript",
+      "issuer": "Meta, on Coursera",
+      "year": "Aug 2024",
+      "url": "https://coursera.org/verify/6CW1JW6P9IJM"
+    },
+    {
+      "name": "Responsive Web Design (about 300 h)",
+      "issuer": "freeCodeCamp",
+      "year": "May 2024",
+      "url": "https://freecodecamp.org/certification/FirasHakima/responsive-web-design"
+    },
+    {
+      "name": "Thysdrus Roman Days festival, 6th edition (organising team)",
+      "issuer": "Association We Love El Jem",
+      "year": "2023",
+      "url": "assets/certificates/thysdrus-el-jem-2023.pdf"
+    }
+  ],
+  "cv": {
+    "en": "assets/cv-en.pdf",
+    "fr": "assets/cv-fr.pdf",
+    "de": "assets/cv-de.pdf",
+    "ar": "assets/cv-ar.pdf"
+  },
+  "extraProjects": [
+    {
+      "title": "Kingdom Gym Manager",
+      "tags": [
+        "Electron",
+        "React.js",
+        "Node.js",
+        "SQLite"
+      ],
+      "repo": "",
+      "video": "assets/projects/kingdom-gym-manager/kingdom-gym-manager-demo.mp4",
+      "videoWebm": "assets/projects/kingdom-gym-manager/kingdom-gym-manager-demo.webm",
+      "poster": "assets/projects/KingdomGym Cover.png",
+      "image": "assets/projects/KingdomGym Cover.png",
+      "demoLabel": {
+        "en": "Kingdom Gym Manager demo recording showing the gym dashboard, member management, scheduling, and local business tools.",
+        "fr": "Vidéo de démonstration de Kingdom Gym Manager montrant le tableau de bord, la gestion des membres, la planification et les outils métier locaux.",
+        "de": "Demo-Aufnahme von Kingdom Gym Manager mit Dashboard, Mitgliederverwaltung, Terminplanung und lokalen Geschäftstools.",
+        "ar": "تسجيل تجريبي لـ Kingdom Gym Manager يوضح لوحة التحكم وإدارة الأعضاء وجدولة المواعيد والأدوات المحلية."
+      },
+      "desc": {
+        "en": "Offline desktop application for managing a gym, with data and business features on a local SQLite database.",
+        "fr": "Application desktop hors ligne pour la gestion d'une salle de sport, avec les données et fonctionnalités métier sur une base SQLite locale.",
+        "de": "Offline-Desktop-Anwendung zur Verwaltung eines Fitnessstudios mit Daten und Fachfunktionen in einer lokalen SQLite-Datenbank.",
+        "ar": "تطبيق سطح مكتب يعمل بدون إنترنت لإدارة قاعة رياضة، مع البيانات والوظائف في قاعدة SQLite محلية."
+      }
+    },
+    {
+      "title": "SharpOS",
+      "tags": [
+        "React.js",
+        "Electron",
+        "Node.js",
+        "MySQL"
+      ],
+      "repo": "",
+      "video": "assets/projects/sharpos/sharpos-demo.mp4",
+      "videoWebm": "assets/projects/sharpos/sharpos-demo.webm",
+      "poster": "assets/projects/SharpOs Cover.png",
+      "image": "assets/projects/SharpOs Cover.png",
+      "demoLabel": {
+        "en": "SharpOS demo recording showing the point-of-sale workflow, product management, sessions, and transactions.",
+        "fr": "Vidéo de démonstration de SharpOS montrant le flux de caisse, la gestion des produits, les sessions et les transactions.",
+        "de": "SharpOS-Demoaufnahme mit Kassensystem, Produktverwaltung, Sitzungen und Transaktionen.",
+        "ar": "تسجيل تجريبي لـ SharpOS يوضح سير العمل في نقطة البيع وإدارة المنتجات والجلسات والمعاملات."
+      },
+      "desc": {
+        "en": "Cross-platform point-of-sale app for restaurants and tea rooms: sales, products, sessions, users and transactions.",
+        "fr": "Application de point de vente multiplateforme pour restaurants et salons de thé : ventes, produits, sessions, utilisateurs et transactions.",
+        "de": "Plattformübergreifendes Kassensystem für Restaurants und Teesalons: Verkäufe, Produkte, Sitzungen, Benutzer und Transaktionen.",
+        "ar": "تطبيق نقطة بيع متعدد المنصات للمطاعم وصالونات الشاي: المبيعات والمنتجات والجلسات والمستخدمون والمعاملات."
+      }
+    },
+    {
+      "title": "Pharma+",
+      "tags": [
+        "MongoDB",
+        "Express",
+        "React",
+        "Node.js"
+      ],
+      "repo": "https://github.com/FirasHakima/Pharma-Plus",
+      "video": "",
+      "videoWebm": "",
+      "poster": "",
+      "image": "assets/projects/pharma-plus-cover.svg",
+      "desc": {
+        "en": "Pharmacy web app (MERN) to buy medical products, book appointments and connect patients, doctors and pharmacists.",
+        "fr": "Application web de pharmacie (MERN) : achat de produits médicaux, rendez-vous et mise en relation entre patients, médecins et pharmaciens.",
+        "de": "Apotheken-Webanwendung (MERN) für medizinische Produkte, Terminbuchung und die Vernetzung von Patienten, Ärzten und Apothekern.",
+        "ar": "تطبيق ويب لصيدلية (MERN) لشراء المنتجات الطبية وحجز المواعيد والربط بين المرضى والأطباء والصيادلة."
+      }
+    }
+  ],
+  "projects": {
+    "Portfolio": {
+      "title": "Portfolio",
+      "image": "assets/projects/portfolio-cover.svg",
+      "tags": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "desc": {
+        "en": "Source code for this personal portfolio website.",
+        "fr": "Code source de ce portfolio personnel.",
+        "de": "Quellcode für diese persönliche Portfolio-Website.",
+        "ar": "الشيفرة المصدرية لهذا الموقع الشخصي لعرض الأعمال."
+      }
+    },
+    "auth-numbers-buddy": {
+      "title": "Auth Numbers Buddy",
+      "image": "assets/projects/auth-numbers-buddy-cover.svg",
+      "tags": [
+        "TypeScript",
+        "React"
+      ],
+      "desc": {
+        "en": "A TypeScript and React application project.",
+        "fr": "Projet d'application développé avec TypeScript et React.",
+        "de": "Ein Anwendungsprojekt mit TypeScript und React.",
+        "ar": "مشروع تطبيق باستخدام TypeScript وReact."
+      }
+    },
+    "Hyundai-hub": {
+      "title": "Hyundai Hub",
+      "image": "assets/projects/Hyundai-hub Cover.png",
+      "tags": [
+        "React",
+        "Node.js",
+        "OCR",
+        "OTP"
+      ],
+      "desc": {
+        "en": "Full-stack web app to book and manage Hyundai vehicle service appointments. Includes OCR scanning of registration documents (Carte Grise), email OTP verification, JWT authentication, and client and admin interfaces.",
+        "fr": "Application web full-stack pour réserver et gérer les rendez-vous d'entretien Hyundai. Inclut le scan OCR de la carte grise, la vérification OTP par e-mail, l'authentification JWT et des interfaces client et administrateur.",
+        "de": "Full-Stack-Webanwendung zur Buchung und Verwaltung von Hyundai-Serviceterminen. Mit OCR-Scan des Fahrzeugscheins (Carte Grise), E-Mail-OTP-Verifizierung, JWT-Authentifizierung sowie Kunden- und Admin-Oberfläche.",
+        "ar": "تطبيق ويب متكامل لحجز وإدارة مواعيد صيانة سيارات هيونداي. يتضمن مسح البطاقة الرمادية بتقنية OCR، والتحقق برمز OTP عبر البريد، ومصادقة JWT، وواجهتين للعميل والمسؤول."
+      }
+    },
+    "Nuit-d-info-2024": {
+      "title": "Nuit de l'Info 2024",
+      "image": "assets/projects/Nuit d'info cover .png",
+      "tags": [
+        "JavaScript",
+        "Team project"
+      ],
+      "desc": {
+        "en": "Team project created for Nuit de l'Info 2024, focused on ocean preservation.",
+        "fr": "Projet d'équipe réalisé pour la Nuit de l'Info 2024, consacré à la préservation des océans.",
+        "de": "Teamprojekt für die Nuit de l'Info 2024 zum Thema Meeresschutz.",
+        "ar": "مشروع جماعي لمسابقة Nuit de l'Info 2024 يركز على حماية المحيطات."
+      }
+    }
+  }
+}

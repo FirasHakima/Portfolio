@@ -207,11 +207,9 @@ dialog#pm[open]{display:flex;flex-direction:column}dialog#pm::backdrop{backgroun
 <footer><div class="wrap" id="foot"></div></footer>
 
 <script>
-/* ============================================================
-   1) EDIT YOUR DATA HERE. Anything marked TODO is a placeholder.
-   Each translated field has: en, fr, de, ar
-   ============================================================ */
-const DATA = {
+/* Portfolio content is loaded from data/portfolio-data.json.
+   This copy is a fallback if the JSON file cannot be reached. */
+let DATA = {
   first: "Firas", last: "Hakima",
   github: "FirasHakima",
   linkedin: "https://www.linkedin.com/in/firas-hakima-b7bb67256/",
@@ -262,7 +260,7 @@ const DATA = {
     {title:"SharpOS", tags:["React.js","Electron","Node.js","MySQL"], repo:"", video:"assets/projects/sharpos/sharpos-demo.mp4", videoWebm:"assets/projects/sharpos/sharpos-demo.webm", poster:"assets/projects/SharpOs Cover.png", image:"assets/projects/SharpOs Cover.png",
      demoLabel:{en:"SharpOS demo recording showing the point-of-sale workflow, product management, sessions, and transactions.",fr:"Vidéo de démonstration de SharpOS montrant le flux de caisse, la gestion des produits, les sessions et les transactions.",de:"SharpOS-Demoaufnahme mit Kassensystem, Produktverwaltung, Sitzungen und Transaktionen.",ar:"تسجيل تجريبي لـ SharpOS يوضح سير العمل في نقطة البيع وإدارة المنتجات والجلسات والمعاملات."},
      desc:{en:"Cross-platform point-of-sale app for restaurants and tea rooms: sales, products, sessions, users and transactions.",fr:"Application de point de vente multiplateforme pour restaurants et salons de thé : ventes, produits, sessions, utilisateurs et transactions.",de:"Plattformübergreifendes Kassensystem für Restaurants und Teesalons: Verkäufe, Produkte, Sitzungen, Benutzer und Transaktionen.",ar:"تطبيق نقطة بيع متعدد المنصات للمطاعم وصالونات الشاي: المبيعات والمنتجات والجلسات والمستخدمون والمعاملات."}},
-    {title:"Pharma+", tags:["MongoDB","Express","React","Node.js"], repo:"https://github.com/FirasHakima/Pharma-Plus", video:"", videoWebm:"", poster:"", image:"",
+    {title:"Pharma+", tags:["MongoDB","Express","React","Node.js"], repo:"https://github.com/FirasHakima/Pharma-Plus", video:"", videoWebm:"", poster:"", image:"assets/projects/pharma-plus-cover.svg",
      desc:{en:"Pharmacy web app (MERN) to buy medical products, book appointments and connect patients, doctors and pharmacists.",fr:"Application web de pharmacie (MERN) : achat de produits médicaux, rendez-vous et mise en relation entre patients, médecins et pharmaciens.",de:"Apotheken-Webanwendung (MERN) für medizinische Produkte, Terminbuchung und die Vernetzung von Patienten, Ärzten und Apothekern.",ar:"تطبيق ويب لصيدلية (MERN) لشراء المنتجات الطبية وحجز المواعيد والربط بين المرضى والأطباء والصيادلة."}}
   ],
   projects: {
@@ -279,6 +277,7 @@ const DATA = {
     },
     "auth-numbers-buddy": {
       title:"Auth Numbers Buddy",
+      image:"assets/projects/auth-numbers-buddy-cover.svg",
       tags:["TypeScript","React"],
       desc:{
         en:"A TypeScript and React application project.",
@@ -501,7 +500,21 @@ if (!reducedMotion.matches) {
     projectObserver.observe(video);
   });
 }
-render();
+async function loadPortfolioData(){
+  try {
+    const response = await fetch("data/portfolio-data.json");
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    const data = await response.json();
+    if (!data || !data.first || !data.last || !data.projects || !Array.isArray(data.extraProjects)) {
+      throw new TypeError("Portfolio data is missing required fields.");
+    }
+    DATA = data;
+  } catch (error) {
+    console.error("Could not load data/portfolio-data.json; using the embedded fallback.", error);
+  }
+  render();
+}
+loadPortfolioData();
 </script>
 </body>
 </html>

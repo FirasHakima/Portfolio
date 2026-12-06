@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#15264a"/>
+      <stop offset="1" stop-color="#0b1427"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="1" cy="0" r="1">
+      <stop stop-color="#2447ff" stop-opacity=".4"/>
+      <stop offset="1" stop-color="#2447ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="675" rx="24" fill="url(#background)"/>
+  <rect width="1200" height="675" rx="24" fill="url(#glow)"/>
+  <text x="600" y="280" font-family="system-ui, sans-serif" font-size="80" font-weight="700" fill="#8fe3c0" text-anchor="middle">🔐</text>
+  <text x="600" y="380" font-family="system-ui, sans-serif" font-size="48" font-weight="600" fill="#fff" text-anchor="middle">Auth Numbers Buddy</text>
+  <text x="600" y="450" font-family="system-ui, sans-serif" font-size="24" fill="#93a0ba" text-anchor="middle">TypeScript • React</text>
+</svg>
