@@ -132,6 +132,12 @@
   ],
   "certs": [
     {
+      "name": "IT Customer Support Basics",
+      "issuer": "Cisco Networking Academy",
+      "year": "Oct 14, 2026",
+      "url": "assets/certificates/it-customer-support-basics.pdf"
+    },
+    {
       "name": "AWS Academy Graduate: Cloud Foundations",
       "issuer": "AWS Academy (20 h)",
       "year": "Jun 2026",
@@ -269,6 +275,42 @@
         "fr": "Application web de pharmacie (MERN) : achat de produits médicaux, rendez-vous et mise en relation entre patients, médecins et pharmaciens.",
         "de": "Apotheken-Webanwendung (MERN) für medizinische Produkte, Terminbuchung und die Vernetzung von Patienten, Ärzten und Apothekern.",
         "ar": "تطبيق ويب لصيدلية (MERN) لشراء المنتجات الطبية وحجز المواعيد والربط بين المرضى والأطباء والصيادلة."
+      }
+    },
+    {
+      "title": "LocaCar",
+      "tags": [
+        "Node.js",
+        "Express",
+        "MySQL",
+        "Prisma",
+        "REST API"
+      ],
+      "repo": "",
+      "image": "assets/projects/locacar-cover.svg",
+      "desc": {
+        "en": "Car rental platform and REST API: customers search the fleet and request bookings, agents manage reservations, and admins oversee vehicles, customers, agencies, and statistics.",
+        "fr": "Plateforme de location de voitures et API REST : les clients recherchent des véhicules et demandent des réservations ; les agents gèrent les réservations et les administrateurs la flotte, les clients, les agences et les statistiques.",
+        "de": "Autovermietungsplattform mit REST-API: Kunden durchsuchen den Fuhrpark und fragen Buchungen an; Mitarbeitende verwalten Reservierungen, während Admins Fahrzeuge, Kunden, Agenturen und Statistiken betreuen.",
+        "ar": "منصة لتأجير السيارات وواجهة REST API: يتصفح العملاء السيارات ويطلبون الحجوزات، بينما يدير الموظفون الحجوزات ويتولى المسؤولون إدارة السيارات والعملاء والوكالات والإحصاءات."
+      }
+    },
+    {
+      "title": "Club Events",
+      "tags": [
+        "React",
+        "Tailwind CSS",
+        "Express",
+        "Node.js",
+        "JWT"
+      ],
+      "repo": "",
+      "image": "assets/projects/club-events-cover.svg",
+      "desc": {
+        "en": "Campus events app for discovering and filtering events, registering or joining waitlists, saving favorites, and creating and managing events.",
+        "fr": "Application d'événements étudiants pour découvrir et filtrer les événements, s'inscrire ou rejoindre une liste d'attente, enregistrer des favoris et créer et gérer des événements.",
+        "de": "Campus-Event-App zum Entdecken und Filtern von Veranstaltungen, Anmelden oder Eintragen in Wartelisten, Speichern von Favoriten und Erstellen und Verwalten von Events.",
+        "ar": "تطبيق للفعاليات الجامعية يتيح اكتشاف الفعاليات وتصفيتها، والتسجيل أو الانضمام إلى قوائم الانتظار، وحفظ المفضلة، وإنشاء الفعاليات وإدارتها."
       }
     }
   ],

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#15264a"/>
+      <stop offset="1" stop-color="#0b1427"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="1" cy="0" r="1">
+      <stop stop-color="#2447ff" stop-opacity=".4"/>
+      <stop offset="1" stop-color="#2447ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="675" rx="24" fill="url(#background)"/>
+  <rect width="1200" height="675" rx="24" fill="url(#glow)"/>
+  <g fill="none" stroke="#8fe3c0" stroke-linecap="round" stroke-linejoin="round" stroke-width="14">
+    <path d="M300 358h50l54-87c13-21 34-34 59-34h197c28 0 52 15 67 39l50 82h45c22 0 40 18 40 40v38H268v-38c0-22 14-40 32-40Z"/>
+    <path d="m421 318 24-39c5-8 12-12 22-12h57v51Zm132 0v-51h103c12 0 22 6 29 17l22 34Z" fill="#8fe3c0" fill-opacity=".12"/>
+    <circle cx="390" cy="433" r="37" fill="#15264a"/>
+    <circle cx="746" cy="433" r="37" fill="#15264a"/>
+  </g>
+  <text x="600" y="535" font-family="system-ui, sans-serif" font-size="58" font-weight="700" fill="#fff" text-anchor="middle">LocaCar</text>
+  <text x="600" y="583" font-family="system-ui, sans-serif" font-size="24" fill="#93a0ba" text-anchor="middle">CAR RENTAL PLATFORM</text>
+</svg>
